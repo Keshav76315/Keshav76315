@@ -34,7 +34,7 @@
 
 ## About Me
 
-Software and ML developer based in **Punjab, India**. Most of my recent work goes past standard CRUD apps—I prefer building things where I have to understand how the underlying layer actually works, whether that's GPU rendering pipelines, reverse proxies running local ML inference, or privacy-first desktop tools.
+Aspiring software and ML developer based in **Punjab, India**. Most of my recent work goes past standard CRUD apps—I prefer building things where I have to understand how the underlying layer actually works, whether that's GPU rendering pipelines, reverse proxies running local ML inference, or privacy-first desktop tools.
 
 - Working across **Rust**, **Go**, **Python**, and **TypeScript/JavaScript** depending on what the problem asks for.
 - Co-building [**Asteria**](https://github.com/anzalkabeer/Asteria), a browser rendering engine written from scratch in Rust with [Anzal Kabeer](https://github.com/anzalkabeer).
