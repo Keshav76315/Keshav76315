@@ -1,6 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED HEADER BANNER -->
+
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111b2b,100:0d1117&height=175&section=header&text=Keshav%20Ghai&fontSize=52&fontColor=e6edf3&fontAlignY=40&desc=Systems%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Developer%20Tools&descSize=17&descColor=58a6ff&descAlignY=66&animation=fadeIn"
   alt="Keshav Ghai banner"
@@ -34,11 +35,7 @@
 
 ## About Me
 
-<<<<<<< HEAD
-Software and ML developer based in **Punjab, India**. Most of my recent work goes past standard CRUD apps—I prefer building things where I have to understand how the underlying layer actually works, whether that's GPU rendering pipelines, reverse proxies running local ML inference, or privacy-first desktop tools.
-=======
 Aspiring software and ML developer based in **Punjab, India**. Most of my recent work goes past standard CRUD apps—I prefer building things where I have to understand how the underlying layer actually works, whether that's GPU rendering pipelines, reverse proxies running local ML inference, or privacy-first desktop tools.
->>>>>>> 5d61b6b8595a474c990c81c55eee34bfe77d00d6
 
 - Working across **Rust**, **Go**, **Python**, and **TypeScript/JavaScript** depending on what the problem asks for.
 - Co-building [**Asteria**](https://github.com/anzalkabeer/Asteria), a browser rendering engine written from scratch in Rust with [Anzal Kabeer](https://github.com/anzalkabeer).
@@ -48,19 +45,20 @@ Aspiring software and ML developer based in **Punjab, India**. Most of my recent
 
 ## Focus Areas
 
-| Area | What I'm Building & Exploring |
-| :--- | :--- |
-| **Systems & Graphics** | HTML/CSS parsing, DOM/layout engines, GPU rendering (`wgpu` / WGSL), networking, and low-latency Go services |
-| **AI & Applied ML** | In-process ONNX inference, anomaly detection, clustering/recommendation pipelines, and local LLMs via Ollama |
+| Area                              | What I'm Building & Exploring                                                                                |
+| :-------------------------------- | :----------------------------------------------------------------------------------------------------------- |
+| **Systems & Graphics**            | HTML/CSS parsing, DOM/layout engines, GPU rendering (`wgpu` / WGSL), networking, and low-latency Go services |
+| **AI & Applied ML**               | In-process ONNX inference, anomaly detection, clustering/recommendation pipelines, and local LLMs via Ollama |
 | **Developer & Local-First Tools** | Reverse proxy middleware, privacy-respecting desktop trackers, telemetry dashboards, and practical utilities |
-| **Full-Stack Web** | TypeScript/React frontends paired with FastAPI, Express, MongoDB, Redis, or Supabase backends |
+| **Full-Stack Web**                | TypeScript/React frontends paired with FastAPI, Express, MongoDB, Redis, or Supabase backends                |
 
 ---
 
 ## Featured Projects
 
 ### 1. [Asteria Rendering Engine (ARE)](https://github.com/anzalkabeer/Asteria)
-> **Browser rendering engine built from scratch** · *Co-built with [Anzal Kabeer](https://github.com/anzalkabeer)*
+
+> **Browser rendering engine built from scratch** · _Co-built with [Anzal Kabeer](https://github.com/anzalkabeer)_
 
 Reads HTML and CSS, computes styles and layout, and paints frames on the GPU—without borrowing from Chromium, Gecko, or third-party web engine crates. Includes a hand-written HTML parser, CSS cascade with `@media` queries, arena-backed DOM, block/inline/flexbox layout, custom TLS networking (`rustls`), GPU-rendered glyphs (`glyphon`), and a tabbed `winit` browser shell with navigation history and live reflow.
 
@@ -69,6 +67,7 @@ Reads HTML and CSS, computes styles and layout, and paints frames on the GPU—w
 ---
 
 ### 2. [turboSH](https://github.com/Keshav76315/turboSH)
+
 > **AI-assisted reverse proxy & anomaly-detection middleware**
 
 High-throughput Go reverse proxy sitting in front of origin backends to inspect HTTP traffic without requiring GPUs. Runs a dual-loop defense: an embedded Isolation Forest **ONNX** model in-process via `onnxruntime_go` for low-latency anomaly scoring, paired with Python/PyTorch temporal sequence models (Transformer / LSTM / Markov) for multi-horizon threat forecasting. Also implements bounded LRU caching with `singleflight` collapse, per-IP token-bucket rate limiting, HMAC-SHA-256 IP redaction, and isolated Prometheus metrics + embedded real-time dashboards on `:9090`.
@@ -78,6 +77,7 @@ High-throughput Go reverse proxy sitting in front of origin backends to inspect 
 ---
 
 ### 3. [Guidon's Eye](https://github.com/Keshav76315/guidons-eye)
+
 > **Privacy-first local productivity coach for Windows**
 
 Desktop focus tracker that keeps activity logs local instead of shipping screen history to the cloud. Captures active-window durations via `active-win` with automatic categorization, enforces soft non-destructive app blocking (minimizes distracting windows instead of killing processes, escalating only after repeated bypass attempts), and wraps an optional AI coaching layer (Gemini / Perplexity) in a circuit breaker for graceful offline degradation.
@@ -87,7 +87,8 @@ Desktop focus tracker that keeps activity logs local instead of shipping screen 
 ---
 
 ### 4. [EduPro Recommendation Engine](https://github.com/Keshav76315/recommendation-engine)
-> **Learner segmentation & course recommendation pipeline** *(Unified Mentor internship project)*
+
+> **Learner segmentation & course recommendation pipeline** _(Unified Mentor internship project)_
 
 Replaces generic course lists with segment-aware recommendations. Aggregates user transaction data into engagement, preference, and behavioral features, segments learners using K-Means clustering, blends cluster popularity with course rating quality, and serves an interactive Streamlit dashboard with PCA and radar-chart cluster exploration.
 
@@ -96,6 +97,7 @@ Replaces generic course lists with segment-aware recommendations. Aggregates use
 ---
 
 ### 5. [LawBuddy AI](https://github.com/Keshav76315/LawBuddy)
+
 > **Local AI legal assistant & case workspace**
 
 Runs entirely offline against custom local models via **Ollama** (`Modelfile` / `LawBuddy:latest`) with no external API calls. Combines legal Q&A chat, document drafting, and client/case/deadline tracking backed by a zero-setup local JSON store with `bcryptjs`-hashed session auth.
@@ -108,13 +110,13 @@ Runs entirely offline against custom local models via **Ollama** (`Modelfile` / 
 <summary><b>More notable repositories</b></summary>
 <br />
 
-| Repository | Description | Stack |
-| :--- | :--- | :--- |
-| [**Archivio**](https://github.com/Keshav76315/archivio) | Interactive Web 1.0/2.0 digital museum with timeline navigation, 3D elements, and URL submission | React · Vite · Three.js / R3F · FastAPI · Redis · MongoDB |
-| [**Med-Safe**](https://github.com/Keshav76315/Med-Safe) | Healthcare web app with medicine reminders, QR/OCR utilities, and E2E tests | TypeScript · React · Supabase (PostgreSQL) · Playwright |
-| [**Synapse**](https://github.com/Keshav76315/synapse) | Lightweight note-keeping web application | TypeScript · React 19 · Vite · DOMPurify |
-| [**ML-models**](https://github.com/Keshav76315/ML-models) | Collection of ML/CV/NLP experiments (tumor detection, leaf disease, mask detection, sentiment, toxicity, clustering) | Python · TensorFlow · scikit-learn · OpenCV · Jupyter |
-| [**Portfolio**](https://keshav-ghai.vercel.app) ([source](https://github.com/Keshav76315/portfolio)) | Personal developer portfolio website | TypeScript · React · Vite · Tailwind CSS · Framer Motion |
+| Repository                                                                                           | Description                                                                                                          | Stack                                                     |
+| :--------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------- |
+| [**Archivio**](https://github.com/Keshav76315/archivio)                                              | Interactive Web 1.0/2.0 digital museum with timeline navigation, 3D elements, and URL submission                     | React · Vite · Three.js / R3F · FastAPI · Redis · MongoDB |
+| [**Med-Safe**](https://github.com/Keshav76315/Med-Safe)                                              | Healthcare web app with medicine reminders, QR/OCR utilities, and E2E tests                                          | TypeScript · React · Supabase (PostgreSQL) · Playwright   |
+| [**Synapse**](https://github.com/Keshav76315/synapse)                                                | Lightweight note-keeping web application                                                                             | TypeScript · React 19 · Vite · DOMPurify                  |
+| [**ML-models**](https://github.com/Keshav76315/ML-models)                                            | Collection of ML/CV/NLP experiments (tumor detection, leaf disease, mask detection, sentiment, toxicity, clustering) | Python · TensorFlow · scikit-learn · OpenCV · Jupyter     |
+| [**Portfolio**](https://keshav-ghai.vercel.app) ([source](https://github.com/Keshav76315/portfolio)) | Personal developer portfolio website                                                                                 | TypeScript · React · Vite · Tailwind CSS · Framer Motion  |
 
 </details>
 
@@ -125,6 +127,7 @@ Runs entirely offline against custom local models via **Ollama** (`Modelfile` / 
 <div align="center">
 
 ### Programming Languages
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/E6EDF3" />
@@ -139,6 +142,7 @@ Runs entirely offline against custom local models via **Ollama** (`Modelfile` / 
 </p>
 
 ### Frontend & Desktop
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" title="React" width="38" height="38" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" alt="Electron" title="Electron" width="38" height="38" />&nbsp;&nbsp;&nbsp;
@@ -152,6 +156,7 @@ Runs entirely offline against custom local models via **Ollama** (`Modelfile` / 
 </p>
 
 ### Backend & APIs
+
 <p align="center">
   <img src="https://cdn.simpleicons.org/gin/00ADD8" alt="Gin" title="Gin (Go)" width="38" height="38" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="38" height="38" />&nbsp;&nbsp;&nbsp;
@@ -167,6 +172,7 @@ Runs entirely offline against custom local models via **Ollama** (`Modelfile` / 
 </p>
 
 ### AI & Machine Learning
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="38" height="38" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" title="TensorFlow" width="38" height="38" />&nbsp;&nbsp;&nbsp;
@@ -179,6 +185,7 @@ Runs entirely offline against custom local models via **Ollama** (`Modelfile` / 
 </p>
 
 ### Databases & Storage
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="38" height="38" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="38" height="38" />&nbsp;&nbsp;&nbsp;
@@ -187,6 +194,7 @@ Runs entirely offline against custom local models via **Ollama** (`Modelfile` / 
 </p>
 
 ### Tools & Infrastructure
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="38" height="38" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" alt="Prometheus" title="Prometheus" width="38" height="38" />&nbsp;&nbsp;&nbsp;
@@ -277,6 +285,7 @@ Runs entirely offline against custom local models via **Ollama** (`Modelfile` / 
 </p>
 
 <!-- CLOSING WAVE -->
+
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111b2b,100:0d1117&height=95&section=footer"
   alt="Footer wave"
